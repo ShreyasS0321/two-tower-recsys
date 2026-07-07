@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data and model artifacts — never committed; see data/README.md
+data/raw/
+data/interim/
+data/processed/
+data/external/
+artifacts/
+*.faiss
+*.index
+*.pt
+*.ckpt
+*.parquet
+*.npy
+*.npz
+
+# Personal study notes — for my own understanding, never published
+_notes/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
